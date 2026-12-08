@@ -406,10 +406,7 @@
     // CONFIGURAÇÃO DO GOOGLE SHEETS (APPS SCRIPT) E WHATSAPP
     // =========================================================================
     const CONFIG = {
-      // 1. Cole dentro das aspas abaixo a URL gerada ao implantar seu Google Apps Script:
       WEBHOOK_URL: "https://script.google.com/macros/s/AKfycbyErSklzEXm9M9YGxaf2xcfDVVVH-g4hqK7TN_hmdpR14HH2esvcchpHbTmRIPZy6U4/exec",
-      
-      // 2. Opcional: seu WhatsApp com 55 + DDD + Número (ex: "5521999999999") se quiser que o cliente também abra conversa com você após enviar:
       CONSULTOR_WHATSAPP: ""
     };
 
@@ -456,11 +453,6 @@
       statusMsg.classList.remove("error");
 
       try {
-        if (!CONFIG.WEBHOOK_URL || CONFIG.WEBHOOK_URL.includes("COLE_AQUI")) {
-");
-        }
-
-        // Envio compatível com Google Apps Script sem bloqueio de CORS
         await fetch(CONFIG.WEBHOOK_URL, {
           method: "POST",
           mode: "no-cors",
